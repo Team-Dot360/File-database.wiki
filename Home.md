@@ -3,8 +3,8 @@
 ## Table of Contents
 
 
-1. [Installation and configuration](#installation-and-configuration)
-2. [Model](#model)
-3. [Database](#database)
-4. [Queries](#queries)
+1. [Installation and configuration](https://github.com/Soft-Valley/File-database/wiki/Installation-and-configuration)
+2. [Model](https://github.com/Soft-Valley/File-database/wiki/Model)
+3. [Database](https://github.com/Soft-Valley/File-database/wiki/Database)
+4. [Queries](https://github.com/Soft-Valley/File-database/wiki/Queries)
 
