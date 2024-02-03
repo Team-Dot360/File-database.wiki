@@ -49,7 +49,7 @@ Suppose you want to create a table for user. Then you need to create a model cla
     php artisan fdb:model name=User --m
 ```
 
-A model and a migration file will be created . Then run [migration command](Database.md)
+A model and a migration file will be created . Then run [migration command](https://github.com/Soft-Valley/File-database/wiki/Database)
 Suppose we have two column in user table. One is `name` and another is `email`. Then we need to create a model class for user. To create a model class for user use the following command:
 
 - For store data in table use the following code:
@@ -110,7 +110,7 @@ Suppose we have two table. One is `users` table and another is `posts` table. We
     php artisan fdb:model name=Post --m
 ```
 
-Then run [migration command](Database.md)
+Then run [migration command](https://github.com/Soft-Valley/File-database/wiki/Database)
 
 ## hasOne
 ```php
@@ -185,4 +185,4 @@ Then you can use the following code to get user of a post:
 ```
 
 > [!TIP]
->  To find more about table Queries you can visit [Query Methods](Queries.md)
+>  To find more about table Queries you can visit [Query Methods](https://github.com/Soft-Valley/File-database/wiki/Database)
