@@ -185,4 +185,4 @@ Then you can use the following code to get user of a post:
 ```
 
 > [!TIP]
->  To find more about table Queries you can visit [Query Methods](Queries.md)
+>  To find more about table Queries you can visit [Query Methods](https://github.com/Soft-Valley/File-database/wiki/Database)
