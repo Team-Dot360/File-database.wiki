@@ -52,6 +52,8 @@ Suppose you want to create a table for user. Then you need to create a model cla
 A model and a migration file will be created . Then run [migration command](https://github.com/Soft-Valley/File-database/wiki/Database)
 Suppose we have two column in user table. One is `name` and another is `email`. Then we need to create a model class for user. To create a model class for user use the following command:
 
+All query starts with static method ```php Model::newQuery() ```
+
 - For store data in table use the following code:
 
 ```php
